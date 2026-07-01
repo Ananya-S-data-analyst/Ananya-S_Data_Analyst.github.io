@@ -49,7 +49,7 @@ body {
 
 /* ===== HERO ===== */
 .hero {
-  height: 90vh;
+  height: 65vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -77,7 +77,7 @@ body {
 
 /* ===== SECTION ===== */
 .section {
-  padding: 80px 20px;
+  padding: 65px 20px;
   max-width: 1100px;
   margin: auto;
   opacity: 0;
@@ -118,22 +118,28 @@ body {
 }
 
 /* ===== SKILLS ===== */
-.skill {
-  margin-bottom: 18px;
+
+.skills-card{
+    padding: 24px 28px;
 }
 
-.skill-bar {
-  background: #ede9fe;
-  border-radius: 20px;
-  overflow: hidden;
+.skills-card h3{
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #5b4b73;
+    font-size: 2rem;
 }
 
-.skill-fill {
-  height: 10px;
-  background: linear-gradient(90deg, #a78bfa, #f9a8d4);
+.skills-card p{
+    line-height: 1.5;
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 14px;
 }
 
-/* ===== PROJECT ===== */
+.skills-card p:last-child{
+    margin-bottom: 0;
+}/* ===== PROJECT ===== */
 .project-img {
   width: 100%;
   margin-top: 12px;
@@ -176,13 +182,46 @@ body {
   background: linear-gradient(135deg, #a78bfa, #f9a8d4);
   color: white;
 }
+/* ===== ABOUT ===== */
+
+.about-text p{
+    max-width: 600px;
+    line-height: 1.8;
+}
+.experience-list{
+    margin-top:16px;
+    padding-left:20px;
+}
+
+.experience-list li{
+    margin-bottom:12px;
+    line-height:1.6;
+    color:#444;
+}
+
+.experience-list li:last-child{
+    margin-bottom:0;
+}
 
 /* ===== MOBILE ===== */
 @media(max-width: 768px) {
   .grid { grid-template-columns: 1fr; }
   .hero h1 { font-size: 36px; }
 }
+/* ===== FOOTER ===== */
 
+.footer {
+    margin-top: 60px;
+    padding: 25px 20px;
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    border-top: 1px solid rgba(0,0,0,0.08);
+}
+
+.footer p {
+    margin: 4px 0;
+}
 </style>
   <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JETKHMHT8L"></script>
@@ -207,25 +246,32 @@ body {
 <div class="hero">
   <h1>Ananya S</h1>
   <p>Data Analyst</p>
-  <p>Transforming data into actionable insights to support business decision-making and performance improvement.</p>
+  <p>Turning complex data into actionable insights that drive smarter business decisions and measurable performance improvement.</p>
+  <p style="font-size:16px;color:#7c7c7c;margin-top:10px;">
+        Customer Analytics • Operations Analytics • Dashboard Development • KPI Reporting • A/B Testing • Business Intelligence 
+  </p>
 </div>
 
 <div class="section" id="about">
   <div class="grid">
-    <div>
+    <div class="about-text">
       <h2>About Me</h2>
       <p>
-        Data Analyst with 1 year of experience at Altigreen Propulsion Labs.Experienced in analyzing data, building dashboards, and delivering insights to improve business performance.
+        Data Analyst with professional experience in analysing operational, testing and R&D experimental data to transform complex datasets into actionable business and product development insights. My work further extends to customer behavioural analytics, KPI monitoring, reporting, dashboard development and process automation improving business visibility and enabling data driven decision making. 
       </p>
     </div>
 
-    <div>
-      <h2>Skills</h2>
-      <div class="skill">SQL<div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
-      <div class="skill">Power BI<div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div></div>
-      <div class="skill">Excel<div class="skill-bar"><div class="skill-fill" style="width:100%"></div></div></div>
-      <div class="skill">Python<div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></div>
-    </div>
+    <div class="card skills-card">
+<h2>Skills</h2>
+
+<p><strong>SQL:</strong> Joins • CTEs • Window Functions • Subqueries • Aggregations</p>
+
+<p><strong>Power BI:</strong> DAX • Power Query • Data Modelling • Dashboarding • Visualization</p>
+
+<p><strong>Excel:</strong> Pivot Tables • Lookup Functions(VLOOKUP, HLOOKUP, XLOOKUP) • INDEX-MATCH • Dashboarding • Automation</p>
+
+<p><strong>Python:</strong> Pandas • NumPy • Matplotlib • EDA • A/B Testing</p>
+</div>
   </div>
 </div>
 
@@ -239,7 +285,9 @@ body {
       <p>CMR Institute of Technology</p>
       <p>CGPA: 8.95</p>
       <br>
-      <a href="https://ieeexplore.ieee.org/document/9545211" target="_blank">View Publication</a>
+      <a href="https://ieeexplore.ieee.org/document/9545211" target="_blank">
+    View IEEE Publication
+</a>
     </div>
 
     <div class="card">
@@ -247,6 +295,15 @@ body {
       <p><strong>Graduate Engineer Trainee – Data Analyst</strong></p>
       <p>Altigreen Propulsion Labs</p>
       <p>Jan 2023 – Jan 2024</p>
+      <ul class="experience-list">
+    <li>Performed Root Cause Analysis (RCA) on vehicle faults to identify failure breakpoints and recurring fault patterns.</li>
+
+    <li>Analyzed ECR/ECO data to evaluate closure rates, turnaround time, and department-wise performance.</li>
+
+    <li>Conducted comparative KPI analysis before and after software updates to measure product performance improvements.</li>
+
+    <li>Converted engineering and operational data into actionable insights to support product development and cross-functional decision making.</li>
+  </ul>
     </div>
   </div>
 </div>
@@ -264,10 +321,10 @@ body {
       Limited visibility into customer retention patterns and demand behavior, impacting repeat purchases and operational planning.</p>
       <p><strong>Analysis & Findings:</strong></p>
       <ul>
-        <li>Analyzed 200K+ customers and ~3M orders to evaluate purchasing behavior</li>
-        <li>Identified that ~85% of users had low reorder rates, highlighting a major retention gap</li>
-        <li>Discovered 7-day and 30-day purchase cycles, enabling behavioral segmentation</li>
-        <li>Peak demand observed between 10 AM – 3 PM, with highest order volume on Sundays</li>
+        <li>Analyzed <strong>200K+</strong> customers and <strong>3M</strong> orders to evaluate purchasing behavior</li>
+        <li>Identified that <strong>85%</strong> of users had low reorder rates, highlighting a major retention gap</li>
+        <li>Discovered <strong>7 day and 30 day</strong> purchase cycles, enabling behavioural segmentation</li>
+        <li>Peak demand observed between 10 AM – 3 PM, with highest order volume on <strong>Sundays</strong></li>
       </ul>
       <p><strong>Recommendations:</strong><br>
       Proposed targeted retention campaigns, optimized inventory allocation based on peak demand, and improved demand forecasting strategies.</p>
@@ -282,10 +339,10 @@ body {
       High employee attrition with limited understanding of key drivers affecting workforce stability.</p>
       <p><strong>Analysis & Findings:</strong></p>
       <ul>
-        <li>Analyzed 1,400+ employee records across departments and roles</li>
+        <li>Analyzed <strong>1,400+</strong> employee records across departments and roles</li>
         <li>Employees working overtime and with low tenure showed 2–3x higher attrition rates</li>
         <li>Strong correlation between low satisfaction scores and employee churn</li>
-        <li>Higher attrition observed in lower salary bands and employees with longer promotion gaps</li>
+        <li><strong>Higher attrition</strong> observed in <strong>lower salary bands</strong> and employees with longer promotion gaps</li>
       </ul>
       <p><strong>Recommendations:</strong><br>
       Suggested workload optimization, improved employee engagement strategies, and targeted compensation and career progression initiatives.</p>
@@ -300,10 +357,10 @@ body {
       Lack of consolidated insights into sales performance, product contribution, and revenue trends.</p>
       <p><strong>Analysis & Findings:</strong></p>
       <ul>
-        <li>Analyzed 9,900+ transactions generating $46K+ revenue and $16K+ profit</li>
+        <li>Analyzed <strong>9,900+</strong> transactions generating <strong>$46K+ revenue and $16K+ profit</strong></li>
         <li>Identified top-performing categories driving majority of revenue</li>
-        <li>Observed ~30% year-over-year growth with seasonal demand patterns</li>
-        <li>City-level analysis showed top regions contributing 20–25% of revenue</li>
+        <li>Observed <strong>30%</strong> year-over-year growth with seasonal demand patterns</li>
+        <li>City-level analysis showed top regions contributing <strong>20–25%</strong> of revenue</li>
       </ul>
       <p><strong>Recommendations:</strong><br>
       Recommended optimizing product mix, improving inventory planning, and aligning staffing with demand patterns.</p>
@@ -318,9 +375,9 @@ body {
       Evaluate whether a new landing page design improves conversion rates compared to the existing version.</p>
       <p><strong>Analysis & Findings:</strong></p>
       <ul>
-        <li>Analyzed ~290K user sessions ensuring proper experiment design and data integrity</li>
-        <li>Applied Two-Proportion Z-Test to compare conversion rates</li>
-        <li>Results showed no statistically significant improvement (p &gt; 0.05)</li>
+        <li>Analyzed <strong>290K</strong> user sessions ensuring proper experiment design and data integrity</li>
+        <li>Applied <strong>Two-Proportion Z-Test</strong> to compare conversion rates</li>
+        <li>Results showed <strong>no statistically significant improvement</strong> (p &gt; 0.05)</li>
       </ul>
       <p><strong>Recommendations:</strong><br>
       Advised retaining the existing design, preventing ineffective rollout and ensuring data-driven decision-making.</p>
@@ -333,7 +390,7 @@ body {
 <div class="section" id="contact">
   <h2>Contact</h2>
   <div class="contact-buttons">
-    <a href="https://drive.google.com/file/d/1eu42NO3WMg9TL_wC_A1oaVPdnwFbPiSu/view?usp=sharing">Resume</a>
+    <a href="https://drive.google.com/file/d/15fd26rGbTSnJbghyKExIVarSH4MiHNnl/view?usp=sharing">Resume</a>
     <a href="https://www.linkedin.com/in/ananya-srinivasan-data-analyst">LinkedIn</a>
     <a href="mailto:ananyasrinivasan134@gmail.com">Email</a>
   </div>
@@ -351,6 +408,9 @@ const observer = new IntersectionObserver(entries => {
 
 sections.forEach(section => observer.observe(section));
 </script>
-
+<footer class="footer">
+    <p>Designed &amp; Developed by Ananya S</p>
+    <p>&copy; 2026</p>
+</footer>
 </body>
 </html>
